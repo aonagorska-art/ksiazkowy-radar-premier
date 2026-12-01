@@ -960,6 +960,16 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/roza-polnocy/"
   },
   {
+    "id": "auto-czwarta-strona-tutto-mio",
+    "title": "Tutto Mio",
+    "author": "Pippa Nixon",
+    "releaseDate": "2026-08-12",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Tutto Mio” autorstwa Pippa Nixon. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/tutto-mio/"
+  },
+  {
     "id": "auto-wydawnictwo-niezwykle-chasing-the-wild-elliott-rose",
     "title": "Chasing the Wild - Elliott Rose",
     "author": "Elliott Rose",
@@ -2618,6 +2628,16 @@
     "genre": "inne",
     "description": "Premiera książki „ŚNIADANIE U TIFFANY'EGO” autorstwa Truman Capote. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/sniadanie-u-tiffanyego-2/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-the-rainshadow-orphans-sieroty-z-rainshadow-ebook",
+    "title": "THE RAINSHADOW ORPHANS. SIEROTY Z RAINSHADOW - ebook",
+    "author": "Naomi Ishiguro",
+    "releaseDate": "2027-01-27",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „THE RAINSHADOW ORPHANS. SIEROTY Z RAINSHADOW - ebook” autorstwa Naomi Ishiguro. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/the-rainshadow-orphans-sieroty-z-rainshadow-ebook/"
   },
   {
     "id": "auto-wydawnictwo-albatros-the-rainshadow-orphans-sieroty-z-rainshadow-barwione-krawedzie",
