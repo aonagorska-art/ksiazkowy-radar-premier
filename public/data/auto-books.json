@@ -60,6 +60,16 @@
     "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/bracia-grimm-biografia/"
   },
   {
+    "id": "auto-czwarta-strona-kino-drugich-szans",
+    "title": "Kino drugich szans",
+    "author": "Thea Weiss",
+    "releaseDate": "2026-01-28",
+    "publisher": "Czwarta Strona",
+    "genre": "fantasy",
+    "description": "Premiera książki „Kino drugich szans” autorstwa Thea Weiss. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/kino-drugich-szans/"
+  },
+  {
     "id": "auto-czwarta-strona-sunlight-nasze-sekrety",
     "title": "Sunlight. Nasze sekrety",
     "author": "Devney Perry",
@@ -278,6 +288,16 @@
     "genre": "romans",
     "description": "Premiera książki „Born of Death - edycja ilustrowana - Outlet - Aleksandra Nil” autorstwa Aleksandra Nil. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/born-of-death-edycja-ilustrowana-outlet"
+  },
+  {
+    "id": "auto-wydawnictwo-poznanskie-goraczka-latynoamerykanska",
+    "title": "Gorączka latynoamerykańska",
+    "author": "Artur Domosławski",
+    "releaseDate": "2026-04-08",
+    "publisher": "Wydawnictwo Poznańskie",
+    "genre": "literatura faktu",
+    "description": "Premiera książki „Gorączka latynoamerykańska” autorstwa Artur Domosławski. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/goraczka-latynoamerykanska/"
   },
   {
     "id": "auto-czwarta-strona-moze-w-innym-zyciu",
@@ -878,6 +898,16 @@
     "genre": "inne",
     "description": "Premiera książki „Kronika mojej ziemskiej wędrówki” autorstwa Daniel Mason. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/kronika-mojej-ziemskiej-wedrowki/"
+  },
+  {
+    "id": "auto-wydawnictwo-poznanskie-w-polnocnym-lesie-wyd-2",
+    "title": "W północnym lesie (wyd.2)",
+    "author": "Daniel Mason",
+    "releaseDate": "2026-07-29",
+    "publisher": "Wydawnictwo Poznańskie",
+    "genre": "inne",
+    "description": "Premiera książki „W północnym lesie (wyd.2)” autorstwa Daniel Mason. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/w-polnocnym-lesie-wyd-2/"
   },
   {
     "id": "auto-wydawnictwo-poznanskie-zloto-srebro-i-krew",
