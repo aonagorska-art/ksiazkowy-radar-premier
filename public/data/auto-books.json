@@ -320,6 +320,16 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/po-prostu-emma-outlet"
   },
   {
+    "id": "auto-czwarta-strona-splendor",
+    "title": "Splendor",
+    "author": "Mika Modrzyńska",
+    "releaseDate": "2026-04-08",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Splendor” autorstwa Mika Modrzyńska. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/splendor/"
+  },
+  {
     "id": "auto-wydawnictwo-poznanskie-zostanmy-przyjaciolmi",
     "title": "Zostańmy przyjaciółmi",
     "author": "Gun-Britt Sundström",
@@ -600,6 +610,16 @@
     "publisherUrl": "https://czwartastrona.pl/produkt/gdybysmy-byli-perfekcyjni/"
   },
   {
+    "id": "auto-czwarta-strona-lekcja-uczuc",
+    "title": "Lekcja uczuć",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-05-20",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Lekcja uczuć” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/lekcja-uczuc/"
+  },
+  {
     "id": "auto-wydawnictwo-niezwykle-pocalunek-smierci-outlet-jessica-foks",
     "title": "Pocałunek śmierci - Outlet - Jessica Foks",
     "author": "Jessica Foks",
@@ -738,6 +758,16 @@
     "genre": "inne",
     "description": "Premiera książki „Krzywda [Seria z Wiktorią Błońską - t.2]” autorstwa Klaudia Muniak. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://czwartastrona.pl/produkt/krzywda/"
+  },
+  {
+    "id": "auto-czwarta-strona-ostatni-obraz",
+    "title": "Ostatni obraz",
+    "author": "Bartosz Szczygielski",
+    "releaseDate": "2026-06-17",
+    "publisher": "Czwarta Strona",
+    "genre": "thriller",
+    "description": "Premiera książki „Ostatni obraz” autorstwa Bartosz Szczygielski. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/ostatni-obraz/"
   },
   {
     "id": "auto-wydawnictwo-poznanskie-prawie-wieczor-wciaz-jasno",
@@ -1160,6 +1190,16 @@
     "publisherUrl": "https://czwartastrona.pl/produkt/poczekam-z-toba/"
   },
   {
+    "id": "auto-czwarta-strona-przeszlosc-wola-moje-imie-seria-z-zamkami-t-1",
+    "title": "Przeszłość woła moje imię [Seria z zamkami t.1]",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-08-26",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Przeszłość woła moje imię [Seria z zamkami t.1]” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/przeszlosc-wola-moje-imie-seria-z-zamkami-t-1/"
+  },
+  {
     "id": "auto-czwarta-strona-skradzione-piekno",
     "title": "Skradzione piękno",
     "author": "Diana Brzezińska",
@@ -1220,6 +1260,16 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/kiedy-bylismy-sierotami-audiobook/"
   },
   {
+    "id": "auto-czwarta-strona-kobiety-wzdychaja-czesciej-wyd-2-takie-rzeczy-tylko-z-mezem",
+    "title": "Kobiety wzdychają częściej (wyd.2) [Takie rzeczy tylko z mężem]",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-09-09",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Kobiety wzdychają częściej (wyd.2) [Takie rzeczy tylko z mężem]” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/kobiety-wzdychaja-czesciej-wyd-2-takie-rzeczy-tylko-z-mezem/"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-krol-smutek-audiobook",
     "title": "KRÓL SMUTEK - audiobook",
     "author": "Joe Hill",
@@ -1230,6 +1280,26 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/krol-smutek-audiobook/"
   },
   {
+    "id": "auto-czwarta-strona-malzenstwo-z-odzysku-wyd-2-takie-rzeczy-tylko-z-mezem",
+    "title": "Małżeństwo z odzysku (wyd.2) [Takie rzeczy tylko z mężem]",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-09-09",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Małżeństwo z odzysku (wyd.2) [Takie rzeczy tylko z mężem]” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/malzenstwo-z-odzysku-wyd-2-takie-rzeczy-tylko-z-mezem/"
+  },
+  {
+    "id": "auto-czwarta-strona-przyjaciolki-wyd-2",
+    "title": "Przyjaciółki (wyd.2)",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-09-09",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Przyjaciółki (wyd.2)” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/przyjaciolki-wyd-2/"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-sekretna-historia-audrey-james-audiobook",
     "title": "SEKRETNA HISTORIA AUDREY JAMES - audiobook",
     "author": "Heather Marshall",
@@ -1238,6 +1308,16 @@
     "genre": "inne",
     "description": "Premiera książki „SEKRETNA HISTORIA AUDREY JAMES - audiobook” autorstwa Heather Marshall. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/sekretna-historia-audrey-james-audiobook/"
+  },
+  {
+    "id": "auto-czwarta-strona-takie-rzeczy-tylko-z-mezem-wyd-3",
+    "title": "Takie rzeczy tylko z mężem (wyd.3)",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-09-09",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Takie rzeczy tylko z mężem (wyd.3)” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/takie-rzeczy-tylko-z-mezem-wyd-3/"
   },
   {
     "id": "auto-czwarta-strona-to-mogla-byc-ona",
@@ -1278,6 +1358,16 @@
     "genre": "inne",
     "description": "Premiera książki „ZDĄŻYĆ PRZED ZMROKIEM - ebook” autorstwa Tana French. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/zdazyc-przed-zmrokiem-ebook/"
+  },
+  {
+    "id": "auto-czwarta-strona-zona-na-pelen-etat-wyd-2-takie-rzeczy-tylko-z-mezem",
+    "title": "Żona na pełen etat (wyd.2) [Takie rzeczy tylko z mężem]",
+    "author": "Agata Przybyłek",
+    "releaseDate": "2026-09-09",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Żona na pełen etat (wyd.2) [Takie rzeczy tylko z mężem]” autorstwa Agata Przybyłek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/zona-na-pelen-etat-wyd-2-takie-rzeczy-tylko-z-mezem/"
   },
   {
     "id": "auto-wydawnictwo-albatros-okruchy-dnia-ebook",
@@ -1438,6 +1528,16 @@
     "genre": "inne",
     "description": "Premiera książki „POWRÓT OJCA CHRZESTNEGO / barwione krawędzie” autorstwa Mario Puzo, Mark Winegardner. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/powrot-ojca-chrzestnego-barwione-krawedzie/"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-sluby-i-pogrzeby-outlet-julia-kubicka",
+    "title": "Śluby i pogrzeby - Outlet - Julia Kubicka",
+    "author": "Julia Kubicka",
+    "releaseDate": "2026-09-23",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Śluby i pogrzeby - Outlet - Julia Kubicka” autorstwa Julia Kubicka. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/sluby-i-pogrzeby-outlet"
   },
   {
     "id": "auto-wydawnictwo-albatros-spij-pij-i-oddychaj-codzienne-nawyki-ktore-zapewnia-ci-dobre-zdrowie",
@@ -2608,6 +2708,16 @@
     "genre": "romans",
     "description": "Premiera książki „Taming the Heart - Elliott Rose” autorstwa Elliott Rose. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/taming-the-heart"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-bezwladne-serca-karolina-urbaniec",
+    "title": "Bezwładne serca - Karolina Urbaniec",
+    "author": "Karolina Urbaniec",
+    "releaseDate": "2027-01-05",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Bezwładne serca - Karolina Urbaniec” autorstwa Karolina Urbaniec. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/bezwladne-serca"
   },
   {
     "id": "auto-wydawnictwo-albatros-mala-ksiega-nadziei-wedlug-malego-smoka",
