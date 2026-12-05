@@ -904,5 +904,16 @@
     "genre": "kryminał",
     "description": "A 1920s Manhattan columnist investigates a disappearance among speakeasies and high society.",
     "publisherUrl": "https://www.hachettebookgroup.com/titles/none/a-crime-of-fashion/9781538773598/"
+  },
+  {
+    "id": "us-auto-the-heretics-80086",
+    "title": "The Heretics",
+    "author": "Joe Abercrombie",
+    "releaseDate": "2027-05-11",
+    "publisher": "Tor Books",
+    "genre": "fantasy",
+    "description": "A forthcoming US release from Tor Books. Open the publisher page for the official description and current publication details.",
+    "publisherUrl": "https://us.macmillan.com/books/9781250880086/the-heretics/",
+    "market": "US"
   }
 ]

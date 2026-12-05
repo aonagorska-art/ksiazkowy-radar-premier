@@ -2720,6 +2720,16 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/bezwladne-serca"
   },
   {
+    "id": "auto-wydawnictwo-niezwykle-ace-ember-kate-crew",
+    "title": "Ace & Ember - Kate Crew",
+    "author": "Kate Crew",
+    "releaseDate": "2027-01-07",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Ace & Ember - Kate Crew” autorstwa Kate Crew. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/ace-ember"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-mala-ksiega-nadziei-wedlug-malego-smoka",
     "title": "MAŁA KSIĘGA NADZIEI WEDŁUG MAŁEGO SMOKA",
     "author": "James Norbury",
@@ -2760,6 +2770,16 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/orlando-uniwersum-siedmiu-siostr/"
   },
   {
+    "id": "auto-wydawnictwo-albatros-orlando-uniwersum-siedmiu-siostr-ebook",
+    "title": "ORLANDO. UNIWERSUM \"SIEDMIU SIÓSTR\" - EBOOK",
+    "author": "Harry Whittaker, Lucinda Riley",
+    "releaseDate": "2027-01-27",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „ORLANDO. UNIWERSUM \"SIEDMIU SIÓSTR\" - EBOOK” autorstwa Harry Whittaker, Lucinda Riley. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/orlando-uniwersum-siedmiu-siostr-ebook/"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-sniadanie-u-tiffany-ego",
     "title": "ŚNIADANIE U TIFFANY'EGO",
     "author": "Truman Capote",
@@ -2788,6 +2808,26 @@
     "genre": "fantasy",
     "description": "Premiera książki „THE RAINSHADOW ORPHANS. SIEROTY Z RAINSHADOW/barwione krawędzie” autorstwa Naomi Ishiguro. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/the-rainshadow-orphans-sieroty-z-rainshadow-barwione-krawedzie/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-krotki-spacer-przez-szeroki-swiat",
+    "title": "KRÓTKI SPACER PRZEZ SZEROKI ŚWIAT",
+    "author": "Douglas Westerbeke",
+    "releaseDate": "2027-02-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „KRÓTKI SPACER PRZEZ SZEROKI ŚWIAT” autorstwa Douglas Westerbeke. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/krotki-spacer-przez-szeroki-swiat/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-krotki-spacer-przez-szeroki-swiat-ebook",
+    "title": "KRÓTKI SPACER PRZEZ SZEROKI ŚWIAT - ebook",
+    "author": "Douglas Westerbeke",
+    "releaseDate": "2027-02-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „KRÓTKI SPACER PRZEZ SZEROKI ŚWIAT - ebook” autorstwa Douglas Westerbeke. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/krotki-spacer-przez-szeroki-swiat-ebook/"
   },
   {
     "id": "auto-wydawnictwo-albatros-nie-zakochaj-sie-we-mnie",
@@ -2828,6 +2868,26 @@
     "genre": "inne",
     "description": "Premiera książki „TO JEJ WINA - ebook” autorstwa Andrea Mara. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/to-jej-wina-ebook/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-dom-orchidei-ebook",
+    "title": "DOM ORCHIDEI - ebook",
+    "author": "Lucinda Riley",
+    "releaseDate": "2027-02-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „DOM ORCHIDEI - ebook” autorstwa Lucinda Riley. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dom-orchidei-ebook/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-dom-orchidei-ilustrowane-brzegi",
+    "title": "DOM ORCHIDEI/ ilustrowane brzegi",
+    "author": "Lucinda Riley",
+    "releaseDate": "2027-02-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „DOM ORCHIDEI/ ilustrowane brzegi” autorstwa Lucinda Riley. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dom-orchidei/"
   },
   {
     "id": "auto-wydawnictwo-albatros-terapia-ebook",
