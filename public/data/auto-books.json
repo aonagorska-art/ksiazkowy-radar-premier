@@ -190,6 +190,16 @@
     "publisherUrl": "https://czwartastrona.pl/produkt/arachnia/"
   },
   {
+    "id": "auto-czwarta-strona-linia-lojalnosci",
+    "title": "Linia lojalności",
+    "author": "Natalia Sońska",
+    "releaseDate": "2026-03-11",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Linia lojalności” autorstwa Natalia Sońska. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/linia-lojalnosci/"
+  },
+  {
     "id": "auto-czwarta-strona-lokatorka",
     "title": "Lokatorka",
     "author": "Freida McFadden",
@@ -2750,6 +2760,26 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/ace-ember"
   },
   {
+    "id": "auto-wydawnictwo-poznanskie-co-cie-czeka-po-smierci-podroz-przez-starozytne-zaswiaty",
+    "title": "Co cię czeka po śmierci. Podróż przez starożytne zaświaty",
+    "author": "Robert Garland",
+    "releaseDate": "2027-01-13",
+    "publisher": "Wydawnictwo Poznańskie",
+    "genre": "inne",
+    "description": "Premiera książki „Co cię czeka po śmierci. Podróż przez starożytne zaświaty” autorstwa Robert Garland. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/co-cie-czeka-po-smierci-podroz-przez-starozytne-zaswiaty/"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-little-hunt-aleksandra-kondraciuk",
+    "title": "Little Hunt - Aleksandra Kondraciuk",
+    "author": "Aleksandra Kondraciuk",
+    "releaseDate": "2027-01-13",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Little Hunt - Aleksandra Kondraciuk” autorstwa Aleksandra Kondraciuk. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/little-hunt"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-mala-ksiega-nadziei-wedlug-malego-smoka",
     "title": "MAŁA KSIĘGA NADZIEI WEDŁUG MAŁEGO SMOKA",
     "author": "James Norbury",
@@ -2758,6 +2788,16 @@
     "genre": "fantasy",
     "description": "Premiera książki „MAŁA KSIĘGA NADZIEI WEDŁUG MAŁEGO SMOKA” autorstwa James Norbury. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/mala-ksiega-nadziei-wedlug-malego-smoka/"
+  },
+  {
+    "id": "auto-wydawnictwo-poznanskie-uwolnij-napiecie-odzyskaj-rownowage-balans",
+    "title": "Uwolnij napięcie, odzyskaj równowagę [Balans]",
+    "author": "Liz Tenuto",
+    "releaseDate": "2027-01-13",
+    "publisher": "Wydawnictwo Poznańskie",
+    "genre": "inne",
+    "description": "Premiera książki „Uwolnij napięcie, odzyskaj równowagę [Balans]” autorstwa Liz Tenuto. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/uwolnij-napiecie-odzyskaj-rownowage-balans/"
   },
   {
     "id": "auto-wydawnictwo-albatros-winny-zawsze-jest-maz",
