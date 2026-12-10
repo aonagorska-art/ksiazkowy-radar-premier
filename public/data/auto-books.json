@@ -2760,6 +2760,16 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/ace-ember"
   },
   {
+    "id": "auto-wydawnictwo-niezwykle-w-cieniu-zniw-edycja-z-barwionymi-brzegami-brynne-weaver",
+    "title": "W cieniu żniw edycja z barwionymi brzegami - Brynne Weaver",
+    "author": "Brynne Weaver",
+    "releaseDate": "2027-01-12",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "fantasy",
+    "description": "Premiera książki „W cieniu żniw edycja z barwionymi brzegami - Brynne Weaver” autorstwa Brynne Weaver. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/fantasy/w-cieniu-zniw"
+  },
+  {
     "id": "auto-wydawnictwo-poznanskie-co-cie-czeka-po-smierci-podroz-przez-starozytne-zaswiaty",
     "title": "Co cię czeka po śmierci. Podróż przez starożytne zaświaty",
     "author": "Robert Garland",
@@ -2768,6 +2778,16 @@
     "genre": "inne",
     "description": "Premiera książki „Co cię czeka po śmierci. Podróż przez starożytne zaświaty” autorstwa Robert Garland. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://wydawnictwopoznanskie.pl/produkt/co-cie-czeka-po-smierci-podroz-przez-starozytne-zaswiaty/"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-i-wish-i-knew-julia-popiel",
+    "title": "I Wish I Knew - Julia Popiel",
+    "author": "Julia Popiel",
+    "releaseDate": "2027-01-13",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „I Wish I Knew - Julia Popiel” autorstwa Julia Popiel. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/i-wish-i-knew"
   },
   {
     "id": "auto-wydawnictwo-niezwykle-little-hunt-aleksandra-kondraciuk",
@@ -2948,6 +2968,36 @@
     "genre": "inne",
     "description": "Premiera książki „DOM ORCHIDEI/ ilustrowane brzegi” autorstwa Lucinda Riley. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dom-orchidei/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-przyjazn",
+    "title": "PRZYJAŹŃ",
+    "author": "Moa Herngren",
+    "releaseDate": "2027-02-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „PRZYJAŹŃ” autorstwa Moa Herngren. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/43790/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-przyjazn-ebook",
+    "title": "PRZYJAŹŃ - ebook",
+    "author": "Moa Herngren",
+    "releaseDate": "2027-02-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „PRZYJAŹŃ - ebook” autorstwa Moa Herngren. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/przyjazn-ebook/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-rodzina-corleone-barwione-krawedzie",
+    "title": "RODZINA CORLEONE / barwione krawędzie",
+    "author": "Mario Puzo, Ed Falco",
+    "releaseDate": "2027-02-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „RODZINA CORLEONE / barwione krawędzie” autorstwa Mario Puzo, Ed Falco. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/rodzina-corleone-barwione-krawedzie/"
   },
   {
     "id": "auto-wydawnictwo-albatros-terapia-ebook",
