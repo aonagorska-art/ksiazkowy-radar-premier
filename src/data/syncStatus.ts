@@ -1,5 +1,5 @@
 export const syncStatus = {
-  updatedAt: '2026-12-12',
+  updatedAt: '2026-12-13',
   checked: 47,
   warnings: 2,
 } as const
