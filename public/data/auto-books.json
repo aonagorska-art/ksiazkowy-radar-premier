@@ -2900,6 +2900,26 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/the-rainshadow-orphans-sieroty-z-rainshadow-barwione-krawedzie/"
   },
   {
+    "id": "auto-wydawnictwo-albatros-dom-ciszy",
+    "title": "DOM CISZY",
+    "author": "Donato Carrisi",
+    "releaseDate": "2027-02-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „DOM CISZY” autorstwa Donato Carrisi. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dom-ciszy/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-dom-ciszy-ebook",
+    "title": "DOM CISZY - ebook",
+    "author": "Donato Carrisi",
+    "releaseDate": "2027-02-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „DOM CISZY - ebook” autorstwa Donato Carrisi. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dom-ciszy-ebook/"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-krotki-spacer-przez-szeroki-swiat",
     "title": "KRÓTKI SPACER PRZEZ SZEROKI ŚWIAT",
     "author": "Douglas Westerbeke",
