@@ -1,27 +1,7 @@
 {
   "updatedAt": "2026-12-16",
-  "checked": 43,
+  "checked": 47,
   "warnings": [
-    {
-      "id": "jaguar-dziewczyna-z-osady",
-      "publisherUrl": "https://wydawnictwo-jaguar.pl/sklep/produkt/1255/dziewczyna-z-osady",
-      "message": "This operation was aborted"
-    },
-    {
-      "id": "jaguar-dziedzictwo-mroku",
-      "publisherUrl": "https://wydawnictwo-jaguar.pl/sklep/produkt/1251/dziedzictwo-mroku",
-      "message": "This operation was aborted"
-    },
-    {
-      "id": "jaguar-gdy-zostanie-tylko-popiol",
-      "publisherUrl": "https://wydawnictwo-jaguar.pl/sklep/produkt/1256/gdy-zostanie-tylko-popiol-niezwiazana-tom-3",
-      "message": "This operation was aborted"
-    },
-    {
-      "id": "jaguar-do-czego-jestes-zdolna",
-      "publisherUrl": "https://wydawnictwo-jaguar.pl/sklep/produkt/1258/do-czego-jestes-zdolna",
-      "message": "This operation was aborted"
-    },
     {
       "id": "uroboros-ksiega-utraconych-godzin",
       "publisherUrl": "https://www.gwfoksal.pl/ksiega-utraconych-godzin-hayley-gelfuso-skua7959a5cc77fea823a2c.html",
