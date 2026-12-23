@@ -10,6 +10,16 @@
     "publisherUrl": "https://czwartastrona.pl/produkt/idealny-syn/"
   },
   {
+    "id": "auto-czwarta-strona-idealny-syn-wyd-2",
+    "title": "Idealny syn (wyd.2)",
+    "author": "Freida McFadden",
+    "releaseDate": "2026-01-14",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Idealny syn (wyd.2)” autorstwa Freida McFadden. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/idealny-syn-wyd-2/"
+  },
+  {
     "id": "auto-wydawnictwo-poznanskie-na-tej-ziemi-seria-dziel-pisarzy-skandynawskich",
     "title": "Na tej ziemi [Seria Dzieł Pisarzy Skandynawskich]",
     "author": "Theis Ørntoft",
@@ -448,6 +458,16 @@
     "genre": "inne",
     "description": "Premiera książki „Oddział D” autorstwa Freida McFadden. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://czwartastrona.pl/produkt/oddzial-d/"
+  },
+  {
+    "id": "auto-czwarta-strona-oddzial-d-wyd-2",
+    "title": "Oddział D (wyd.2)",
+    "author": "Freida McFadden",
+    "releaseDate": "2026-05-06",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Oddział D (wyd.2)” autorstwa Freida McFadden. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/oddzial-d-wyd-2/"
   },
   {
     "id": "auto-czwarta-strona-podziemne-krolestwo-the-veiled-kingdom-t-1",
@@ -2770,6 +2790,16 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/fantasy/w-cieniu-zniw"
   },
   {
+    "id": "auto-czwarta-strona-apartament-wyd-2",
+    "title": "Apartament (wyd.2)",
+    "author": "Izabela Janiszewska",
+    "releaseDate": "2027-01-13",
+    "publisher": "Czwarta Strona",
+    "genre": "inne",
+    "description": "Premiera książki „Apartament (wyd.2)” autorstwa Izabela Janiszewska. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://czwartastrona.pl/produkt/apartament-wyd-2/"
+  },
+  {
     "id": "auto-wydawnictwo-poznanskie-co-cie-czeka-po-smierci-podroz-przez-starozytne-zaswiaty",
     "title": "Co cię czeka po śmierci. Podróż przez starożytne zaświaty",
     "author": "Robert Garland",
@@ -2928,6 +2958,26 @@
     "genre": "fantasy",
     "description": "Premiera książki „THE RAINSHADOW ORPHANS. SIEROTY Z RAINSHADOW/barwione krawędzie” autorstwa Naomi Ishiguro. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/the-rainshadow-orphans-sieroty-z-rainshadow-barwione-krawedzie/"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-veiled-darkness-weronika-plota",
+    "title": "Veiled Darkness - Weronika Plota",
+    "author": "Weronika Plota",
+    "releaseDate": "2027-01-27",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Veiled Darkness - Weronika Plota” autorstwa Weronika Plota. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/veiled-darkness"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-promise-me-sara-cate",
+    "title": "Promise me - Sara Cate",
+    "author": "Sara Cate",
+    "releaseDate": "2027-01-28",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Promise me - Sara Cate” autorstwa Sara Cate. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/promise-me"
   },
   {
     "id": "auto-wydawnictwo-albatros-dom-ciszy",
