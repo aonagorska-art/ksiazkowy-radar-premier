@@ -1,7 +1,27 @@
 {
-  "updatedAt": "2026-12-25",
-  "checked": 47,
+  "updatedAt": "2026-12-26",
+  "checked": 43,
   "warnings": [
+    {
+      "id": "niezwykle-tarantula",
+      "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/tarantula",
+      "message": "nie znaleziono daty premiery"
+    },
+    {
+      "id": "niezwykle-dom-kier",
+      "publisherUrl": "https://wydawnictwoniezwykle.pl/fantasy/dom-kier",
+      "message": "nie znaleziono daty premiery"
+    },
+    {
+      "id": "niezwykle-reckless-titan",
+      "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/reckless-titan",
+      "message": "nie znaleziono daty premiery"
+    },
+    {
+      "id": "niezwykle-off-script",
+      "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/off-script",
+      "message": "nie znaleziono daty premiery"
+    },
     {
       "id": "uroboros-ksiega-utraconych-godzin",
       "publisherUrl": "https://www.gwfoksal.pl/ksiega-utraconych-godzin-hayley-gelfuso-skua7959a5cc77fea823a2c.html",
