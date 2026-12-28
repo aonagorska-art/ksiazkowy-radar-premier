@@ -2970,6 +2970,26 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/veiled-darkness"
   },
   {
+    "id": "auto-wydawnictwo-albatros-zbrodnia-za-zbrodnie",
+    "title": "ZBRODNIA ZA ZBRODNIĘ",
+    "author": "Steve Cavanagh",
+    "releaseDate": "2027-01-27",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „ZBRODNIA ZA ZBRODNIĘ” autorstwa Steve Cavanagh. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/zbrodnia-za-zbrodnie/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-zbrodnia-za-zbrodnie-ebook",
+    "title": "ZBRODNIA ZA ZBRODNIĘ - ebook",
+    "author": "Steve Cavanagh",
+    "releaseDate": "2027-01-27",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „ZBRODNIA ZA ZBRODNIĘ - ebook” autorstwa Steve Cavanagh. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/zbrodnia-za-zbrodnie-ebook/"
+  },
+  {
     "id": "auto-wydawnictwo-niezwykle-promise-me-sara-cate",
     "title": "Promise me - Sara Cate",
     "author": "Sara Cate",
@@ -3110,6 +3130,26 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/rodzina-corleone-barwione-krawedzie/"
   },
   {
+    "id": "auto-wydawnictwo-albatros-dobre-wibracje-dobre-zycie",
+    "title": "DOBRE WIBRACJE, DOBRE ŻYCIE",
+    "author": "Vex King",
+    "releaseDate": "2027-03-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „DOBRE WIBRACJE, DOBRE ŻYCIE” autorstwa Vex King. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dobre-wibracje-dobre-zycie/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-dobre-wibracje-dobre-zycie-ebook",
+    "title": "DOBRE WIBRACJE, DOBRE ŻYCIE - ebook",
+    "author": "Vex King",
+    "releaseDate": "2027-03-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „DOBRE WIBRACJE, DOBRE ŻYCIE - ebook” autorstwa Vex King. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dobre-wibracje-dobre-zycie-ebook/"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-terapia-ebook",
     "title": "TERAPIA - ebook",
     "author": "Sebastian Fitzek",
@@ -3128,5 +3168,25 @@
     "genre": "inne",
     "description": "Premiera książki „TERAPIA/limitowana edycja” autorstwa Sebastian Fitzek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/terapia-limitowana-edycja/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-niebezpieczna-misja-panny-lambert",
+    "title": "NIEBEZPIECZNA MISJA PANNY LAMBERT",
+    "author": "Kazuo Ishiguro",
+    "releaseDate": "2027-03-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „NIEBEZPIECZNA MISJA PANNY LAMBERT” autorstwa Kazuo Ishiguro. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/niebezpieczna-misja-panny-lambert/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-niebezpieczna-misja-panny-lambert-ebook",
+    "title": "NIEBEZPIECZNA MISJA PANNY LAMBERT - ebook",
+    "author": "Kazuo Ishiguro",
+    "releaseDate": "2027-03-24",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „NIEBEZPIECZNA MISJA PANNY LAMBERT - ebook” autorstwa Kazuo Ishiguro. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/niebezpieczna-misja-panny-lambert-ebook/"
   }
 ]
