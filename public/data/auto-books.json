@@ -2880,6 +2880,16 @@
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/winny-zawsze-jest-maz/"
   },
   {
+    "id": "auto-wydawnictwo-albatros-winny-zawsze-jest-maz-audiobook",
+    "title": "WINNY ZAWSZE JEST MĄŻ - audiobook",
+    "author": "C.L. Taylor",
+    "releaseDate": "2027-01-13",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „WINNY ZAWSZE JEST MĄŻ - audiobook” autorstwa C.L. Taylor. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/winny-zawsze-jest-maz-audiobook/"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-winny-zawsze-jest-maz-ebook",
     "title": "WINNY ZAWSZE JEST MĄŻ - ebook",
     "author": "C.L. Taylor",
@@ -2908,6 +2918,16 @@
     "genre": "romans",
     "description": "Premiera książki „No One Even Knows My Name - Angelika Kołodziej” autorstwa Angelika Kołodziej. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/no-one-even-knows-my-name"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-dom-ktory-mnie-obserwuje-jessica-foks",
+    "title": "Dom, który mnie obserwuje - Jessica Foks",
+    "author": "Jessica Foks",
+    "releaseDate": "2027-01-27",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Dom, który mnie obserwuje - Jessica Foks” autorstwa Jessica Foks. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/new-adult-2/dom-ktory-mnie-obserwuje"
   },
   {
     "id": "auto-wydawnictwo-albatros-orlando-uniwersum-siedmiu-siostr",
@@ -3148,6 +3168,16 @@
     "genre": "inne",
     "description": "Premiera książki „DOBRE WIBRACJE, DOBRE ŻYCIE - ebook” autorstwa Vex King. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/dobre-wibracje-dobre-zycie-ebook/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-terapia-audiobook",
+    "title": "TERAPIA - audiobook",
+    "author": "Sebastian Fitzek",
+    "releaseDate": "2027-03-10",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „TERAPIA - audiobook” autorstwa Sebastian Fitzek. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/terapia-audiobook/"
   },
   {
     "id": "auto-wydawnictwo-albatros-terapia-ebook",

@@ -494,6 +494,17 @@
     "publisherUrl": "https://www.hachettebookgroup.com/titles/liana-cincotti/a-summer-of-stars/9781538779286/"
   },
   {
+    "id": "us-auto-the-calamities-91812",
+    "title": "The Calamities",
+    "author": "Chuck Wendig",
+    "releaseDate": "2026-08-18",
+    "publisher": "Del Rey",
+    "genre": "literatura piękna",
+    "description": "A forthcoming US release from Del Rey. Open the publisher page for the official description and current publication details.",
+    "publisherUrl": "https://www.penguinrandomhouse.com/search/?q=9798217091812",
+    "market": "US"
+  },
+  {
     "id": "us-2026-divine-gardener",
     "title": "The Divine Gardener's Handbook",
     "author": "Eli Snow",
@@ -938,6 +949,17 @@
     "genre": "dark romans",
     "description": "A seductive historical romance shaped by a marriage of convenience and dangerous secrets.",
     "publisherUrl": "https://www.hachettebookgroup.com/titles/navessa-allen/scandal/9781538784334/"
+  },
+  {
+    "id": "us-auto-this-crimson-ruin-22033",
+    "title": "This Crimson Ruin",
+    "author": "Rebecca Thorne",
+    "releaseDate": "2026-12-01",
+    "publisher": "Tor Books",
+    "genre": "literatura piękna",
+    "description": "A forthcoming US release from Tor Books. Open the publisher page for the official description and current publication details.",
+    "publisherUrl": "https://us.macmillan.com/books/9781250422033/this-crimson-ruin/",
+    "market": "US"
   },
   {
     "id": "us-2026-crime-fashion",
