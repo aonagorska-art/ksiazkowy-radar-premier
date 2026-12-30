@@ -526,6 +526,17 @@
     "market": "US"
   },
   {
+    "id": "us-auto-dead-beat-78825",
+    "title": "Dead Beat",
+    "author": "Leigh Bardugo",
+    "releaseDate": "2026-09-01",
+    "publisher": "Flatiron Books",
+    "genre": "horror",
+    "description": "A forthcoming US release from Flatiron Books. Open the publisher page for the official description and current publication details.",
+    "publisherUrl": "https://us.macmillan.com/books/9781250478825/dead-beat/",
+    "market": "US"
+  },
+  {
     "id": "us-2026-dragons-heists",
     "title": "Dragons, Heists, and Other Retirement Plans",
     "author": "Meg Pennerson",
