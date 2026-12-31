@@ -1,7 +1,22 @@
 {
-  "updatedAt": "2026-12-30",
-  "checked": 47,
+  "updatedAt": "2026-12-31",
+  "checked": 44,
   "warnings": [
+    {
+      "id": "znak-lowcy-bolu",
+      "publisherUrl": "https://www.znak.com.pl/p/lowcy-bolu-bora-chung-489000",
+      "message": "HTTP 403"
+    },
+    {
+      "id": "znak-budujac",
+      "publisherUrl": "https://www.znak.com.pl/p/budujac-autobiografia-grazyny-kulczyk-grazyna-kulczyk-492745",
+      "message": "HTTP 403"
+    },
+    {
+      "id": "moondrive-krolowa-roz",
+      "publisherUrl": "https://www.znak.com.pl/p/krolowa-roz-wydanie-specjalne-sasha-peyton-smith-492434",
+      "message": "HTTP 403"
+    },
     {
       "id": "uroboros-ksiega-utraconych-godzin",
       "publisherUrl": "https://www.gwfoksal.pl/ksiega-utraconych-godzin-hayley-gelfuso-skua7959a5cc77fea823a2c.html",

@@ -2920,6 +2920,16 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/fantasy/blackthorn"
   },
   {
+    "id": "auto-wydawnictwo-albatros-msciciel-audiobook",
+    "title": "MŚCICIEL - audiobook",
+    "author": "Frederick Forsyth",
+    "releaseDate": "2027-01-20",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „MŚCICIEL - audiobook” autorstwa Frederick Forsyth. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/msciciel-audiobook/"
+  },
+  {
     "id": "auto-wydawnictwo-niezwykle-no-one-even-knows-my-name-angelika-kolodziej",
     "title": "No One Even Knows My Name - Angelika Kołodziej",
     "author": "Angelika Kołodziej",
@@ -3080,6 +3090,26 @@
     "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/nigdy-albo-na-zawsze"
   },
   {
+    "id": "auto-wydawnictwo-niezwykle-wesela-i-skandale-julia-kubicka",
+    "title": "Wesela i skandale - Julia Kubicka",
+    "author": "Julia Kubicka",
+    "releaseDate": "2027-02-03",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Wesela i skandale - Julia Kubicka” autorstwa Julia Kubicka. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/wesela-i-skandale"
+  },
+  {
+    "id": "auto-wydawnictwo-niezwykle-savor-it-tarah-dewitt",
+    "title": "Savor It - Tarah DeWitt",
+    "author": "Tarah DeWitt",
+    "releaseDate": "2027-02-04",
+    "publisher": "Wydawnictwo NieZwykłe",
+    "genre": "romans",
+    "description": "Premiera książki „Savor It - Tarah DeWitt” autorstwa Tarah DeWitt. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://wydawnictwoniezwykle.pl/romans-i-erotyka/savor-it"
+  },
+  {
     "id": "auto-wydawnictwo-albatros-dom-ciszy",
     "title": "DOM CISZY",
     "author": "Donato Carrisi",
@@ -3198,6 +3228,16 @@
     "genre": "inne",
     "description": "Premiera książki „TO JEJ WINA - ebook” autorstwa Andrea Mara. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
     "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/to-jej-wina-ebook/"
+  },
+  {
+    "id": "auto-wydawnictwo-albatros-piesc-boga-audiobook",
+    "title": "PIĘŚĆ BOGA - audiobook",
+    "author": "Frederick Forsyth",
+    "releaseDate": "2027-02-17",
+    "publisher": "Wydawnictwo Albatros",
+    "genre": "inne",
+    "description": "Premiera książki „PIĘŚĆ BOGA - audiobook” autorstwa Frederick Forsyth. Sprawdź oficjalną kartę wydawcy, aby przeczytać pełny opis.",
+    "publisherUrl": "https://www.wydawnictwoalbatros.com/ksiazki/piesc-boga-audiobook/"
   },
   {
     "id": "auto-wydawnictwo-albatros-dom-orchidei-ebook",
